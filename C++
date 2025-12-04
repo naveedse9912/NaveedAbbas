@@ -2,9 +2,9 @@
 using namespace std;
 
 int main() {
-    while (true) {   // condition is always true
+    while (true) {   
         cout << "This loop runs forever!" << endl;
     }
 
-    return 0; // this line will never execute
+   
 }
