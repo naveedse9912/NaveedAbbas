@@ -1,0 +1,10 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    while (true) {   // condition is always true
+        cout << "This loop runs forever!" << endl;
+    }
+
+    return 0; // this line will never execute
+}
